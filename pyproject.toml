@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "currentscript"
+version = "1.1.0"
+description = "链式电路描述与仿真库（纯标准库）"
+requires-python = ">=3.9"
+readme = "README.md"
+authors = [{ name = "高晨旭" }]
+
+[tool.setuptools]
+packages = ["currentscript"]
